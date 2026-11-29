@@ -286,5 +286,9 @@
   "64dd233bcf6b4dd3df8177e5c651f0a925a63c3d": {
     "zh": "教你的 Agent 使用 Obsidian 以及 Markdown、Bases、JSON Canvas 等开放格式。",
     "at": "2026-11-27T08:55:52+00:00"
+  },
+  "8d34349655444cc6eb901473c14ad8a86e636348": {
+    "zh": "避免常见的 App Store 和 Google Play 拒审。开放 playbook 与提交前 guard，包含 128 个已记录的拒审模式及修复方案、隐私清单与 Data safety 检查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法律），以及面向 AI coding agents 的 skill。",
+    "at": "2026-11-29T07:50:26+00:00"
   }
 }
