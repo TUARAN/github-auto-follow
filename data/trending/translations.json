@@ -290,5 +290,9 @@
   "8d34349655444cc6eb901473c14ad8a86e636348": {
     "zh": "避免常见的 App Store 和 Google Play 拒审。开放 playbook 与提交前 guard，包含 128 个已记录的拒审模式及修复方案、隐私清单与 Data safety 检查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄法律），以及面向 AI coding agents 的 skill。",
     "at": "2026-11-29T07:50:26+00:00"
+  },
+  "c499485f64afc89184f1f5d29beda392a82219a8": {
+    "zh": "Firecrawl 是让您的 Agent 更智能的知识基础设施。它将您的 Agent 连接到网络，以及 Alexandria——我们涵盖其他一切内容的库。",
+    "at": "2026-12-01T16:28:46+00:00"
   }
 }
