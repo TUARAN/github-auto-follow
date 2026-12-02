@@ -294,5 +294,9 @@
   "c499485f64afc89184f1f5d29beda392a82219a8": {
     "zh": "Firecrawl 是让您的 Agent 更智能的知识基础设施。它将您的 Agent 连接到网络，以及 Alexandria——我们涵盖其他一切内容的库。",
     "at": "2026-12-01T16:28:46+00:00"
+  },
+  "a9f0b5775c4a480b8615fd96dbe364431c581818": {
+    "zh": "为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 提供的编辑类图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。无 Mermaid 粗制滥造。",
+    "at": "2026-12-02T01:03:45+00:00"
   }
 }
