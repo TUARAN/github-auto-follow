@@ -298,5 +298,13 @@
   "a9f0b5775c4a480b8615fd96dbe364431c581818": {
     "zh": "为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 提供的编辑类图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。无 Mermaid 粗制滥造。",
     "at": "2026-12-02T01:03:45+00:00"
+  },
+  "c2a26a07e0b1cbca78a8a66a6d1146c6458a6cdf": {
+    "zh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源研究任何话题。",
+    "at": "2026-12-03T01:05:36+00:00"
+  },
+  "74a6c5d0d654a789f3239963058976236f53a9ab": {
+    "zh": "面向编码 Agent 的本地视频编辑器：41 个 FFmpeg 工具，具备机器可读契约和 MCP server，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、重构图、响度、平台导出。无需云服务，无需 API keys。",
+    "at": "2026-12-03T01:05:36+00:00"
   }
 }
