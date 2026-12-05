@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:47:23+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars": 339530,
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "GitHub 今日趋势，当天新增 694 star"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "description_zh": "Bitcoin Core 集成/暂存树",
+      "language": "C++",
+      "stars": 91028,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "reason": "GitHub 今日趋势，当天新增 49 star"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_zh": "生成式 UI 的开放标准",
+      "language": "TypeScript",
+      "stars": 17185,
+      "url": "https://github.com/thesysdev/openui",
+      "reason": "GitHub 今日趋势，当天新增 231 star"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "description": "",
+      "description_zh": "",
+      "language": "Python",
+      "stars": 20410,
+      "url": "https://github.com/andrewyng/openworker",
+      "reason": "GitHub 今日趋势，当天新增 297 star"
+    },
+    {
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "description_zh": "🎓 一条计算机科学自学教育之路！",
+      "language": "",
+      "stars": 21312,
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "reason": "GitHub 今日趋势，当天新增 59 star"
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "description_zh": "一个面向 Android 和 Linux 的轻量级、类 LXC 容器运行时。以零性能损耗原生运行完整 Linux 发行版",
+      "language": "Kotlin",
+      "stars": 3075,
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "reason": "GitHub 今日趋势，当天新增 135 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 7186,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 今日趋势，当天新增 28 star"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。",
+      "language": "TypeScript",
+      "stars": 31354,
+      "url": "https://github.com/Infisical/infisical",
+      "reason": "GitHub 今日趋势，当天新增 66 star"
+    },
+    {
+      "full_name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_zh": "Cursor 插件规范与官方插件",
+      "language": "TypeScript",
+      "stars": 21648,
+      "url": "https://github.com/cursor/plugins",
+      "reason": "GitHub 今日趋势，当天新增 279 star"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "description_zh": "面向编码 Agent 的 Chrome DevTools",
+      "language": "TypeScript",
+      "stars": 60598,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "reason": "GitHub 今日趋势，当天新增 158 star"
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "description_zh": "TradingAgents：迈向 Agentic 金融研究",
+      "language": "TypeScript",
+      "stars": 125104,
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "reason": "GitHub 今日趋势，当天新增 215 star"
+    },
+    {
+      "full_name": "anthropics/formal-math",
+      "description": "",
+      "description_zh": "",
+      "language": "Lean",
+      "stars": 1915,
+      "url": "https://github.com/anthropics/formal-math",
+      "reason": "GitHub 本周趋势，本周新增 761 star"
+    },
+    {
+      "full_name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description_zh": "免训练的语言模型修改：移除审查、抑制废话、减少谄媚等",
+      "language": "Python",
+      "stars": 45492,
+      "url": "https://github.com/p-e-w/heretic",
+      "reason": "GitHub 本周趋势，本周新增 2050 star"
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description_zh": "一个用于漏洞挖掘和外部红队工作的 Claude Code 技能包——包含 85 个技能、16 个斜杠命令、681 个已披露报告模式，覆盖 24 个核心漏洞类别，以及企业身份 + 基础设施攻击矩阵。",
+      "language": "Python",
+      "stars": 35305,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "reason": "GitHub 本周趋势，本周新增 9864 star"
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "description_zh": "AutoClip｜开源的 OpusClip 替代方案——本地优先的 AI 剪辑与 MCP server，零订阅。一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 22085,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "reason": "GitHub 本周趋势，本周新增 4676 star"
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "description_zh": "排名第一的 Agent 社交搜索引擎。AI Agent 技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15+ 来源研究任何话题。",
+      "language": "Python",
+      "stars": 80686,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "reason": "GitHub 本周趋势，本周新增 4550 star"
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description_zh": "由热门品牌设计系统分析而成的 DESIGN.md 文件合集。将其中一个放入你的项目，让编码 Agent 生成匹配的 UI。",
+      "language": "",
+      "stars": 133447,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "reason": "GitHub 本周趋势，本周新增 3289 star"
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description_zh": "为 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 提供的编辑类图表设计。54 种图表类型。自包含 HTML + SVG。无阴影。无 Mermaid 粗制滥造。",
+      "language": "HTML",
+      "stars": 79181,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "reason": "GitHub 本周趋势，本周新增 4880 star"
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "description_zh": "“CLI-Anything：让所有软件都成为 Agent 原生”——CLI-Hub：https://clianything.cc/",
+      "language": "Python",
+      "stars": 70983,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "reason": "GitHub 本周趋势，本周新增 4236 star"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_zh": "一个行之有效的 Agent 技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars": 332839,
+      "url": "https://github.com/obra/superpowers",
+      "reason": "GitHub 本周趋势，本周新增 6175 star"
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "description_zh": "一个专为配合 Stitch MCP 服务器使用而设计的 Agent Skills 库。每个技能都遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。",
+      "language": "TypeScript",
+      "stars": 16474,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "reason": "GitHub 本周趋势，本周新增 2963 star"
+    },
+    {
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_zh": "Orca 让你用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一组机器人。可在桌面端、移动端和远程运行时使用。",
+      "language": "TypeScript",
+      "stars": 156472,
+      "url": "https://github.com/stablyai/orca",
+      "reason": "GitHub 本周趋势，本周新增 14211 star"
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "description_zh": "不止于 Notion 和 Miro。AFFiNE（读作 [ə‘fain]）是新一代知识库，将规划、整理与创作融为一体。隐私优先、开源、可定制、开箱即用。",
+      "language": "TypeScript",
+      "stars": 82394,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "reason": "GitHub 本周趋势，本周新增 3257 star"
+    },
+    {
+      "full_name": "yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "description_zh": "面向团队的多玩家 Agent 框架",
+      "language": "TypeScript",
+      "stars": 16264,
+      "url": "https://github.com/yc-software/qm",
+      "reason": "GitHub 本周趋势，本周新增 440 star"
+    },
+    {
+      "full_name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description_zh": "一个 1.2 MB 的纯 Rust 重写版无头 Blender，专为 AI Agent 打造——3D B-rep 建模引擎、CLI 和 MCP 服务器",
+      "language": "Rust",
+      "stars": 7743,
+      "url": "https://github.com/wrong-nebula/forma",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "nvdriver/nvdriver",
+      "description": "",
+      "description_zh": "",
+      "language": "Rust",
+      "stars": 6666,
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "description_zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI OS，在单张 RTX 3090 上以纯 x86-64 NASM 和 SM86 SASS 运行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中 64K 上下文，Tiny C + 热重载）。",
+      "language": "Assembly",
+      "stars": 5836,
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_zh": "超级游戏 Agent——用 AI 发布你的首款 10 万美元游戏。面向 20+ 编码 Agent（Claude Code、Codex、DeepSeek）的 Unity 与 Unreal，附带 100+ 可二次创作的爆款游戏。将 3D 和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+      "language": "TypeScript",
+      "stars": 5463,
+      "url": "https://github.com/nexu-io/opengame",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "description_zh": "iOS 配件级位置模拟器（iAP2 / MFi-v3 / NMEA）",
+      "language": "Swift",
+      "stars": 4844,
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_zh": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，可代表你向数据经纪商发送退出和删除请求。",
+      "language": "Python",
+      "stars": 4565,
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "reason": "近 14 日新建仓库，星标较多"
+    }
+  ]
+}
