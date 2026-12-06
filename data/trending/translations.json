@@ -378,5 +378,33 @@
   "7eaab96d13980cb4a28e2c7f087d67b8edbadb3c": {
     "zh": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，可代表你向数据经纪商发送退出和删除请求。",
     "at": "2026-12-05T00:47:23+00:00"
+  },
+  "c84dcd306508e30010d8de558e652a0fe26abb01": {
+    "zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "1b814995eeb67d8cfb6520da2fadd8b4f072dfe8": {
+    "zh": "用于运行和训练 LLM 与扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "435928dead22a1e2eea90d0128ae718707e4b7d0": {
+    "zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "c7956e620ef5a05563f4e527cb660592dfbd3126": {
+    "zh": "使用 C/C++ 进行 LLM 推理",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "0be5ed374bcbee6e93d01a45604a9313e0e1a443": {
+    "zh": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及另外 6 种 harness）（13 亿+ 免费 token），现在还可通过浏览器使用原生浏览器会话（多 harness + 多模型），类似 OpenClaw（支持语音 + 符合服务条款）",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "02e85428c5788daca685d11fbcb932ca17368c04": {
+    "zh": "关于如何使用 Figma MCP server 的指南",
+    "at": "2026-12-06T00:50:09+00:00"
+  },
+  "471e80d97e5154c76116de88bd7890ec3012e828": {
+    "zh": "面向 WhatsApp 的可自托管 CRM 模板——共享收件箱、联系人、销售管道、群发消息和无代码自动化。Fork 它、打上你的品牌、托管它。",
+    "at": "2026-12-06T00:50:09+00:00"
   }
 }
