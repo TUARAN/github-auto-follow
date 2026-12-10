@@ -502,5 +502,37 @@
   "6071a36c94f7c211a4a2016b428e70a437ecdcac": {
     "zh": "让任何网站成为你的 CLI，并为 AI Agent（Claude Code、Cursor、MCP）自动化你已登录的 Chrome。内置 170+ 网站适配器 + 通用浏览器原语。",
     "at": "2026-12-09T00:48:26+00:00"
+  },
+  "52f899be23c960ce5ec4c15c641c9d337029342c": {
+    "zh": "Hindsight：会学习的 Agent 记忆",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "4085d32d9297a9b97c750f641f54d1d68b3d983b": {
+    "zh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 个 Agent。零遥测。",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "e50bacac26993e7fa694ff8e016e8e297a43ad14": {
+    "zh": "一站式桌面本地 AI 工作室：聊天、图像与视频生成以及编码 Agent 集于一个免费开源应用。支持 Windows 和 Linux。无需 Docker、无需终端、无需云端。",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "513e797439b85135a01a1ceb247cd984ba270c36": {
+    "zh": "用于构建 Agent 化 IM 机器人的生产级平台 - 生产级多平台智能机器人开发平台 / Agent、知识库编排、插件系统 / 支持 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等机器人，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、deerflow",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "ead735f50a2637e318ec5ebbe4d347da54ca1f93": {
+    "zh": "Sellbird（原 Harvey）：开源外联平台，运行在你的 Claude 或 ChatGPT 套餐上。寻找公司和决策者、验证邮箱、撰写个性化冷邮件、发送并处理回复。",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "527160a274c85e426760547aeb0d6b2b5593b06f": {
+    "zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. 查看英文版了解更多见解。",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "16ff5735538ef1af30be2c98752835486d78ff6f": {
+    "zh": "面向 AI Agent 的跨 harness、自我改进记忆层。加入我们的社区：https://discord.com/invite/zdNChS2fBu",
+    "at": "2026-12-10T00:57:28+00:00"
+  },
+  "a4c72210ed4f3b691986b70e8a771a75250171f4": {
+    "zh": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI Agent，是无头 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+    "at": "2026-12-10T00:57:28+00:00"
   }
 }
