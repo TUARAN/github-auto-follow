@@ -534,5 +534,37 @@
   "a4c72210ed4f3b691986b70e8a771a75250171f4": {
     "zh": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI Agent，是无头 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
     "at": "2026-12-10T00:57:28+00:00"
+  },
+  "610a2b2390d72965d454153181f0423456afd22a": {
+    "zh": "在聊天中工作的 AI Agent - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 的 Bots，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "0c068a2ee67cfc9f8c7a828cbe9306fe59c0b76d": {
+    "zh": "Salesforce 精选的用于构建应用的 agent 技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "3199644b41c1a072bf0434bd99c271c1a71c45d5": {
+    "zh": "与你共同成长的 agent",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "4fb65658e9dfd8fa862749b6819369c5b85c7e46": {
+    "zh": "一个 GPU 加速、开源的 Rust UI 框架，融合即时模式与保留模式。🚀",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "75194c9183080b4b816650ffe8ebf902030bd20e": {
+    "zh": "开源实时全球情报仪表盘、REST API 和 MCP server——实时地缘政治、冲突、航运咽喉要道、市场和国别风险。",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "7d8f684dbe487b6e680502b548958782b0ff74b4": {
+    "zh": "MiniMax Code：在成本与注意力约束下交付智能",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "5c518853e6e78d26da70b7cef65d99988660102c": {
+    "zh": "Laravel Rust 是一个面向雄心勃勃应用的全栈 Web 框架。",
+    "at": "2026-12-11T00:56:31+00:00"
+  },
+  "3e80517e3bd478b0797f7fb20a8bec06cad21e4a": {
+    "zh": "Laravel 是一个用于构建雄心勃勃应用的 Web 应用框架。这是该框架的 Rust 实现。",
+    "at": "2026-12-11T00:56:31+00:00"
   }
 }

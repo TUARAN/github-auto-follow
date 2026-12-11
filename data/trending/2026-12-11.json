@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:56:31+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_zh": "在聊天中工作的 AI Agent - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 的 Bots，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+      "language": "Python",
+      "stars": 21755,
+      "url": "https://github.com/langbot-app/LangBot",
+      "reason": "GitHub 今日趋势，当天新增 832 star"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_zh": "开源推理引擎，可将模型分布到你的 GPU、RAM 和 SSD 上，使其能在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或仅用 CPU。",
+      "language": "Rust",
+      "stars": 16477,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "reason": "GitHub 今日趋势，当天新增 1741 star"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_zh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 个 Agent。零遥测。",
+      "language": "JavaScript",
+      "stars": 35851,
+      "url": "https://github.com/mksglu/context-mode",
+      "reason": "GitHub 今日趋势，当天新增 438 star"
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description_zh": "Salesforce 精选的用于构建应用的 agent 技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。",
+      "language": "Python",
+      "stars": 1345,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "reason": "GitHub 今日趋势，当天新增 6 star"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "description_zh": "与你共同成长的 agent",
+      "language": "Python",
+      "stars": 270227,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "GitHub 今日趋势，当天新增 384 star"
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_zh": "Hindsight：会学习的 Agent 记忆",
+      "language": "Python",
+      "stars": 69663,
+      "url": "https://github.com/hindsightai/hindsight",
+      "reason": "GitHub 今日趋势，当天新增 2235 star"
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "description_zh": "AI 副业赚钱大集合，教你如何利用 AI 做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. 查看英文版了解更多见解。",
+      "language": "CSS",
+      "stars": 10978,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "reason": "GitHub 今日趋势，当天新增 1184 star"
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "description_zh": "一个 GPU 加速、开源的 Rust UI 框架，融合即时模式与保留模式。🚀",
+      "language": "Rust",
+      "stars": 4540,
+      "url": "https://github.com/zed-industries/gpui",
+      "reason": "GitHub 今日趋势，当天新增 948 star"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP server——实时地缘政治、冲突、航运咽喉要道、市场和国别风险。",
+      "language": "TypeScript",
+      "stars": 92279,
+      "url": "https://github.com/koala73/worldmonitor",
+      "reason": "GitHub 今日趋势，当天新增 239 star"
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "description_zh": "MiniMax Code：在成本与注意力约束下交付智能",
+      "language": "TypeScript",
+      "stars": 2990,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "reason": "GitHub 今日趋势，当天新增 201 star"
+    },
+    {
+      "full_name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "description_zh": "免费开源的分布式 RESTful 搜索引擎",
+      "language": "Java",
+      "stars": 79428,
+      "url": "https://github.com/elastic/elasticsearch",
+      "reason": "GitHub 今日趋势，当天新增 238 star"
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "description_zh": "一站式桌面本地 AI 工作室：聊天、图像与视频生成以及编码 Agent 集于一个免费开源应用。支持 Windows 和 Linux。无需 Docker、无需终端、无需云端。",
+      "language": "TypeScript",
+      "stars": 7395,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "reason": "GitHub 今日趋势，当天新增 1102 star"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_zh": "生成式 UI 的开放标准",
+      "language": "TypeScript",
+      "stars": 22442,
+      "url": "https://github.com/thesysdev/openui",
+      "reason": "GitHub 本周趋势，本周新增 5893 star"
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "language": "C++",
+      "stars": 5666,
+      "url": "https://github.com/jesdga95/basalt",
+      "reason": "GitHub 本周趋势，本周新增 2859 star"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "description": "",
+      "description_zh": "",
+      "language": "Python",
+      "stars": 22918,
+      "url": "https://github.com/andrewyng/openworker",
+      "reason": "GitHub 本周趋势，本周新增 2909 star"
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description_zh": "由热门品牌设计系统分析而成的 DESIGN.md 文件合集。将其中一个放入你的项目，让编码 Agent 生成匹配的 UI。",
+      "language": "",
+      "stars": 138703,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "reason": "GitHub 本周趋势，本周新增 6790 star"
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_zh": "在任何消费级硬件上运行大型 AI 模型：Windows / Linux / Mac 一键安装。Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。",
+      "language": "C++",
+      "stars": 59796,
+      "url": "https://github.com/Niko1221/Strata",
+      "reason": "GitHub 本周趋势，本周新增 9398 star"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "description_zh": "Bitcoin Core 集成/暂存树",
+      "language": "C++",
+      "stars": 92323,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "reason": "GitHub 本周趋势，本周新增 1566 star"
+    },
+    {
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_zh": "Orca 让你用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一组机器人。可在桌面端、移动端和远程运行时使用。",
+      "language": "TypeScript",
+      "stars": 172753,
+      "url": "https://github.com/stablyai/orca",
+      "reason": "GitHub 本周趋势，本周新增 18651 star"
+    },
+    {
+      "full_name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description_zh": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存——可从 macOS 菜单栏管理",
+      "language": "Python",
+      "stars": 25380,
+      "url": "https://github.com/jundot/omlx",
+      "reason": "GitHub 本周趋势，本周新增 1179 star"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_zh": "Infisical 是用于保护密钥、证书、访问权限和 AI Agent 的开源平台。",
+      "language": "TypeScript",
+      "stars": 33652,
+      "url": "https://github.com/Infisical/infisical",
+      "reason": "GitHub 本周趋势，本周新增 2610 star"
+    },
+    {
+      "full_name": "laravel/rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "description_zh": "Laravel Rust 是一个面向雄心勃勃应用的全栈 Web 框架。",
+      "language": "TypeScript",
+      "stars": 3125,
+      "url": "https://github.com/laravel/rust",
+      "reason": "GitHub 本周趋势，本周新增 945 star"
+    },
+    {
+      "full_name": "laravel/rust-framework",
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "description_zh": "Laravel 是一个用于构建雄心勃勃应用的 Web 应用框架。这是该框架的 Rust 实现。",
+      "language": "Rust",
+      "stars": 1233,
+      "url": "https://github.com/laravel/rust-framework",
+      "reason": "GitHub 本周趋势，本周新增 349 star"
+    },
+    {
+      "full_name": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "description_zh": "面向 WhatsApp 的可自托管 CRM 模板——共享收件箱、联系人、销售管道、群发消息和无代码自动化。Fork 它、打上你的品牌、托管它。",
+      "language": "TypeScript",
+      "stars": 4320,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "reason": "GitHub 本周趋势，本周新增 1372 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 10648,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 本周趋势，本周新增 3337 star"
+    },
+    {
+      "full_name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_zh": "Cursor 插件规范与官方插件",
+      "language": "TypeScript",
+      "stars": 23084,
+      "url": "https://github.com/cursor/plugins",
+      "reason": "GitHub 本周趋势，本周新增 1756 star"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description_zh": "用于运行和训练 LLM 与扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "language": "Python",
+      "stars": 83195,
+      "url": "https://github.com/unslothai/unsloth",
+      "reason": "GitHub 本周趋势，本周新增 2496 star"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "description_zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 走查。一个适用于 Claude Code、Codex、Cursor 等的 Agent Skill。",
+      "language": "JavaScript",
+      "stars": 107460,
+      "url": "https://github.com/tt-a1i/archify",
+      "reason": "GitHub 本周趋势，本周新增 4584 star"
+    },
+    {
+      "full_name": "figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "description_zh": "关于如何使用 Figma MCP server 的指南",
+      "language": "Python",
+      "stars": 2572,
+      "url": "https://github.com/figma/mcp-server-guide",
+      "reason": "GitHub 本周趋势，本周新增 304 star"
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_zh": "一个 1.2 MB 的纯 Rust 3D 建模引擎，面向 AI Agent，是无头 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
+      "language": "Rust",
+      "stars": 17478,
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "近 14 日新建仓库，星标较多"
+    }
+  ]
+}
