@@ -566,5 +566,29 @@
   "3e80517e3bd478b0797f7fb20a8bec06cad21e4a": {
     "zh": "Laravel 是一个用于构建雄心勃勃应用的 Web 应用框架。这是该框架的 Rust 实现。",
     "at": "2026-12-11T00:56:31+00:00"
+  },
+  "37271ea1ea61b566311a2694289b109360826bc0": {
+    "zh": "一个用于多阶段安全审计的编码 Agent 技能，提供经独立验证的机器可读发现",
+    "at": "2026-12-12T00:56:14+00:00"
+  },
+  "8abf312c25b6f1ea14994ccbdee4bdd5f4233595": {
+    "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — 支持 Claude Code、Codex 及 40+ agents",
+    "at": "2026-12-12T00:56:14+00:00"
+  },
+  "ecd9790607ee0fd7f63a36a8fb62b4c426ee2f31": {
+    "zh": "面向高度监管团队以及任何希望在自己电脑上使用 AI 的人提供的私有 AI agents。一个完全离线运行的开源 Python agent 框架。",
+    "at": "2026-12-12T00:56:14+00:00"
+  },
+  "20044efc1ba196235f0078631686f11cb13f2aae": {
+    "zh": "让你的 AI agent 像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。",
+    "at": "2026-12-12T00:56:14+00:00"
+  },
+  "65f84354dbe6b2050e7b605b8b3a4bb0adf5383d": {
+    "zh": "面向 agentic 系统的模型路由器。在 <50ms 内将每个 prompt 路由到正确的模型。仅需更改一个 endpoint 即可将成本降低 40-70%。",
+    "at": "2026-12-12T00:56:14+00:00"
+  },
+  "c51334d6ef161cfe54a911aca28541d87126abf3": {
+    "zh": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。",
+    "at": "2026-12-12T00:56:14+00:00"
   }
 }
