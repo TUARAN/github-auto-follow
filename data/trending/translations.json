@@ -590,5 +590,33 @@
   "c51334d6ef161cfe54a911aca28541d87126abf3": {
     "zh": "跨平台 Xcode 替代品。在 Linux、Windows、macOS 上使用 SwiftPM 构建和部署 iOS 应用。",
     "at": "2026-12-12T00:56:14+00:00"
+  },
+  "da6bb79296854df47747638c28c185fb79655be5": {
+    "zh": "在聊天中工作的 AI Agent - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 的 Bots，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "70e9cdbfc1bdbe4b676e7f38ce39f253b7e25a63": {
+    "zh": "ARTEX：AI 自主渗透测试系统。自托管、模型无关、有证据支撑的发现结果。是 Autumn-27/ARTEX 的社区延续，AGPL-3.0。",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "bd09fa4b55800aae06d117ae354311e768094ac3": {
+    "zh": "封闭 AI bots 的开放、可自托管替代方案。生产就绪、完全可定制，并可接入任何技术栈：任何 agent、任何模型、任何工具。",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "bf55f80a4f0169a4fc72f4613e5ade9dca610038": {
+    "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排行榜、阅读、播放、订阅、离线下载和隐私控制",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "3bab0731ad6ed188e6b6e25f52bd05acaee2829c": {
+    "zh": "LarpCity 主仓库。",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "bcebeab03364b8dd68e78ca8970e46bbefa34a47": {
+    "zh": "打开一个 app，你就进入了 iOS。",
+    "at": "2026-12-13T01:00:09+00:00"
+  },
+  "0e5f013c2c426141d99e74d17bf4d8425479cec3": {
+    "zh": "在 Windows 上以独立窗口运行 macOS 应用。WSM 管理运行时，并支持 Xcode、iOS Simulator、USB 设备转发和桌面集成。macOS 27 支持为实验性。",
+    "at": "2026-12-13T01:00:09+00:00"
   }
 }
