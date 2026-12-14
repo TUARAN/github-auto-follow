@@ -618,5 +618,29 @@
   "0e5f013c2c426141d99e74d17bf4d8425479cec3": {
     "zh": "在 Windows 上以独立窗口运行 macOS 应用。WSM 管理运行时，并支持 Xcode、iOS Simulator、USB 设备转发和桌面集成。macOS 27 支持为实验性。",
     "at": "2026-12-13T01:00:09+00:00"
+  },
+  "7e3ebccaa85b903b51d0320c3cb044665337d718": {
+    "zh": "Shannon 是一款面向 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，在生产环境上线前证明漏洞存在。",
+    "at": "2026-12-14T01:00:43+00:00"
+  },
+  "4306c6120b7a11bf3b066e6a3a95119939e6ef9f": {
+    "zh": "数百个模型与提供商。一条命令即可找出能在你硬件上运行的方案。",
+    "at": "2026-12-14T01:00:43+00:00"
+  },
+  "be28dd4ece1931af8886bf2a8b64510474d1eb3f": {
+    "zh": "Kronos：面向金融市场语言的基础模型",
+    "at": "2026-12-14T01:00:43+00:00"
+  },
+  "8987459719ae9f93274893b4e2d7f6145cf6367c": {
+    "zh": "一款 OSINT 工具，可按用户名和邮箱在社交网络中搜索账号。",
+    "at": "2026-12-14T01:00:43+00:00"
+  },
+  "4f798e4598bceedcaf06fba8801f49e2c797ccff": {
+    "zh": "开源、自托管的客户支持工单系统，以单一二进制文件交付。Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
+    "at": "2026-12-14T01:00:43+00:00"
+  },
+  "b5839ed691ded06f54934e7770122bbb04c2c131": {
+    "zh": "在聊天中工作的 AI Agent——让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 的 Bot，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+    "at": "2026-12-14T01:00:43+00:00"
   }
 }
