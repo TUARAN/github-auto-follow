@@ -642,5 +642,29 @@
   "b5839ed691ded06f54934e7770122bbb04c2c131": {
     "zh": "在聊天中工作的 AI Agent——让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 的 Bot，例如集成 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
     "at": "2026-12-14T01:00:43+00:00"
+  },
+  "2a264fca8518d727d07dcbfe46f7dbd163747e94": {
+    "zh": "开源 AI 视频编辑器：编辑你自己的素材，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 出品。",
+    "at": "2026-12-15T00:55:37+00:00"
+  },
+  "f144903a114a68a35fb22214b22ef5e30dbfc816": {
+    "zh": "用 Rust 重写的 Minecraft 26.3。",
+    "at": "2026-12-15T00:55:37+00:00"
+  },
+  "52c1dfd38b19f340bc0889f2a43d889ae12c4063": {
+    "zh": "Codex 的技能目录",
+    "at": "2026-12-15T00:55:37+00:00"
+  },
+  "cf27b38e6c23bf5307b18671b67ecffb8c3fbeda": {
+    "zh": "qBittorrent BitTorrent 客户端",
+    "at": "2026-12-15T00:55:37+00:00"
+  },
+  "a11f72915326aa8f9108552e3bcb02b5eb0764c7": {
+    "zh": "使用 OpenAI API 的示例和指南",
+    "at": "2026-12-15T00:55:37+00:00"
+  },
+  "a0ec790fac83c3866ec79df834dfdf173c65ed94": {
+    "zh": "显示并控制你的 Android 设备",
+    "at": "2026-12-15T00:55:37+00:00"
   }
 }
