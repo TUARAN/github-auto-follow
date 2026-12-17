@@ -694,5 +694,29 @@
   "83856288722f34d5fdcc99c4da9597509af8faa0": {
     "zh": "OpenAI Skydive 的头号开源替代方案。说话，它就点击。适用于 macOS 的语音 + 屏幕 Agent，可与任何模型配合使用。",
     "at": "2026-12-16T00:46:52+00:00"
+  },
+  "942efc3991aea9e3763b8280551c5c7716994de2": {
+    "zh": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 臻于完美",
+    "at": "2026-12-17T00:43:40+00:00"
+  },
+  "46e0696dddc92082bda1f334317dce007358ae57": {
+    "zh": "一个用 Avalonia 构建的开源 C# 和 .NET IDE，支持 Windows、macOS 和 Linux：基于 Roslyn 的编辑器、自带支持热重载的调试器、CPU 和内存分析器、面向 Avalonia 和 WPF 的 XAML 工具，以及供编码 Agent 使用的 MCP 服务器。",
+    "at": "2026-12-17T00:43:40+00:00"
+  },
+  "170d6e1838f148e4b97496fbf6f4cd2ef17727b3": {
+    "zh": "社区维护的华为昇腾 vLLM 硬件插件",
+    "at": "2026-12-17T00:43:40+00:00"
+  },
+  "d6162a320b7aa479bd13d689ba79e8bd69f57de3": {
+    "zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM",
+    "at": "2026-12-17T00:43:40+00:00"
+  },
+  "0d8b2f5762e45c65fefefdf37fe591a70b418109": {
+    "zh": "⚡️ 用 Go 编写的、受 Express 启发的 Web 框架",
+    "at": "2026-12-17T00:43:40+00:00"
+  },
+  "092dbc6273db208e5e7e7cc419a759a1a0ab9076": {
+    "zh": "在你的聊天中工作的 AI Agent——让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 等的 Bot，例如集成 ChatGPT（GPT Astra）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+    "at": "2026-12-17T00:43:40+00:00"
   }
 }
