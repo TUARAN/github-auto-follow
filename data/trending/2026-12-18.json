@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T08:44:18+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_zh": "OpenAI 插件",
+      "language": "JavaScript",
+      "stars": 11234,
+      "url": "https://github.com/openai/plugins",
+      "reason": "GitHub 今日趋势，当天新增 1248 star"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars": 350844,
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "GitHub 今日趋势，当天新增 1347 star"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 臻于完美",
+      "language": "HTML",
+      "stars": 72501,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "reason": "GitHub 今日趋势，当天新增 1265 star"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "用于 Gemini API、SDK 以及模型/Agent 交互的技能",
+      "language": "Python",
+      "stars": 5947,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "reason": "GitHub 今日趋势，当天新增 265 star"
+    },
+    {
+      "full_name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "description_zh": "一款快速的原生 Microsoft Teams 聊天客户端。",
+      "language": "Rust",
+      "stars": 3060,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "reason": "GitHub 今日趋势，当天新增 670 star"
+    },
+    {
+      "full_name": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "description_zh": "⚡️ 用 Go 编写的、受 Express 启发的 Web 框架",
+      "language": "Go",
+      "stars": 40971,
+      "url": "https://github.com/gofiber/fiber",
+      "reason": "GitHub 今日趋势，当天新增 385 star"
+    },
+    {
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "description_zh": "openpilot 是一个机器人操作系统。目前，它可为 300 多款受支持的汽车升级驾驶辅助系统。",
+      "language": "Python",
+      "stars": 65322,
+      "url": "https://github.com/commaai/openpilot",
+      "reason": "GitHub 今日趋势，当天新增 218 star"
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "description_zh": "在容器、Kubernetes、代码仓库、云等环境中发现漏洞、错误配置、密钥和 SBOM",
+      "language": "Go",
+      "stars": 40806,
+      "url": "https://github.com/aquasecurity/trivy",
+      "reason": "GitHub 今日趋势，当天新增 369 star"
+    },
+    {
+      "full_name": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "description_zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持后退调试、Hot Reload、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及可供你的 AI 编码 Agent 使用的工具。",
+      "language": "C#",
+      "stars": 2152,
+      "url": "https://github.com/Zaneris/passenger",
+      "reason": "GitHub 今日趋势，当天新增 386 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 19181,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 今日趋势，当天新增 1419 star"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_zh": "一个行之有效的 Agent 技能框架与软件开发方法论。",
+      "language": "Shell",
+      "stars": 339784,
+      "url": "https://github.com/obra/superpowers",
+      "reason": "GitHub 今日趋势，当天新增 571 star"
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排行榜、阅读、播放、订阅、离线下载和隐私控制",
+      "language": "TypeScript",
+      "stars": 19244,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "reason": "GitHub 本周趋势，本周新增 13305 star"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_zh": "免费本地插件，让工具输出不进入编码 Agent 的上下文窗口。沙箱与 SQLite FTS5 搜索，上下文字节数减少 99%。支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 个 Agent。零遥测。",
+      "language": "JavaScript",
+      "stars": 42129,
+      "url": "https://github.com/mksglu/context-mode",
+      "reason": "GitHub 本周趋势，本周新增 6461 star"
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_zh": "在你的聊天中工作的 AI Agent——让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 等的 Bot，例如集成 ChatGPT（GPT Astra）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
+      "language": "Python",
+      "stars": 25585,
+      "url": "https://github.com/langbot-app/LangBot",
+      "reason": "GitHub 本周趋势，本周新增 4378 star"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_zh": "开源推理引擎，可将模型分布到你的 GPU、RAM 和 SSD 上，使其能在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或仅用 CPU。",
+      "language": "Rust",
+      "stars": 21776,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "reason": "GitHub 本周趋势，本周新增 5835 star"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "description_zh": "开源实时全球情报仪表盘、REST API 和 MCP server——实时地缘政治、冲突、航运咽喉要道、市场和国别风险。",
+      "language": "TypeScript",
+      "stars": 95417,
+      "url": "https://github.com/koala73/worldmonitor",
+      "reason": "GitHub 本周趋势，本周新增 3418 star"
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "description_zh": "MiniMax Code：在成本与注意力约束下交付智能",
+      "language": "TypeScript",
+      "stars": 3764,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "reason": "GitHub 本周趋势，本周新增 940 star"
+    },
+    {
+      "full_name": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "description_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — 支持 Claude Code、Codex 及 40+ agents",
+      "language": "Python",
+      "stars": 24099,
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "reason": "GitHub 本周趋势，本周新增 952 star"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "description_zh": "与你共同成长的 agent",
+      "language": "Python",
+      "stars": 273942,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "GitHub 本周趋势，本周新增 4257 star"
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "language": "C++",
+      "stars": 8025,
+      "url": "https://github.com/jesdga95/basalt",
+      "reason": "GitHub 本周趋势，本周新增 2461 star"
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_zh": "Hindsight：会学习的 Agent 记忆",
+      "language": "Python",
+      "stars": 74537,
+      "url": "https://github.com/hindsightai/hindsight",
+      "reason": "GitHub 本周趋势，本周新增 6103 star"
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description_zh": "Salesforce 精选的用于构建应用的 agent 技能集合。针对 Agentforce Vibes 优化，兼容所有 AI 工具。",
+      "language": "Python",
+      "stars": 1758,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "reason": "GitHub 本周趋势，本周新增 506 star"
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "description_zh": "让你的 AI agent 像房间里最懒的资深开发者一样思考。最好的代码是你从未写过的代码。",
+      "language": "JavaScript",
+      "stars": 215418,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "reason": "GitHub 本周趋势，本周新增 7133 star"
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_zh": "OpenAI Skydive 的头号开源替代方案。说话，它就点击。适用于 macOS 的语音 + 屏幕 Agent，可与任何模型配合使用。",
+      "language": "Python",
+      "stars": 25869,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_zh": "打开一个 app，你就进入了 iOS。",
+      "language": "C++",
+      "stars": 15507,
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "description_zh": "VODKA——由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "stars": 13302,
+      "url": "https://github.com/skuza-oss/vodka",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_zh": "Game-Anything：玩游戏，学一切",
+      "language": "JavaScript",
+      "stars": 8219,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_zh": "在你自己的电脑或手机上运行你自己的无审查 AI。一条命令即可检查设备、挑选排名最佳的模型，并在 Ollama 中安装和调优。免费、离线、私密。",
+      "language": "Python",
+      "stars": 7428,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_zh": "适用于 macOS、Windows 和 Linux 的最佳 OpenAI Skydive 开源替代方案。可通过 ChatGPT 或 Gemini Live 用语音或文本控制桌面，也可使用 Ollama 和 Whisper 离线运行。",
+      "language": "JavaScript",
+      "stars": 4811,
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_zh": "精选的 Claude 交易资源列表。",
+      "language": "Python",
+      "stars": 4694,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "近 14 日新建仓库，星标较多"
+    }
+  ]
+}

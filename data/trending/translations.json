@@ -718,5 +718,25 @@
   "092dbc6273db208e5e7e7cc419a759a1a0ab9076": {
     "zh": "在你的聊天中工作的 AI Agent——让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / 适用于 Discord / Slack / LINE / Telegram / WeChat（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 等的 Bot，例如集成 ChatGPT（GPT Astra）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica",
     "at": "2026-12-17T00:43:40+00:00"
+  },
+  "bca94c6cb6984eb4af0163adeb7a7fc93323f034": {
+    "zh": "用于 Gemini API、SDK 以及模型/Agent 交互的技能",
+    "at": "2026-12-18T00:44:18+00:00"
+  },
+  "1af877a6c1097c191e708f6ab44c7a133d0b0e5d": {
+    "zh": "openpilot 是一个机器人操作系统。目前，它可为 300 多款受支持的汽车升级驾驶辅助系统。",
+    "at": "2026-12-18T00:44:18+00:00"
+  },
+  "35130339fddd5f80a9190ef5ff1662a89e830544": {
+    "zh": "一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持后退调试、Hot Reload、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及可供你的 AI 编码 Agent 使用的工具。",
+    "at": "2026-12-18T00:44:18+00:00"
+  },
+  "ddc3df34df65a96792a3c22ed50bd4b45e3f59fe": {
+    "zh": "适用于 macOS、Windows 和 Linux 的最佳 OpenAI Skydive 开源替代方案。可通过 ChatGPT 或 Gemini Live 用语音或文本控制桌面，也可使用 Ollama 和 Whisper 离线运行。",
+    "at": "2026-12-18T00:44:18+00:00"
+  },
+  "304a3f20fe98bd431fa080e11ab16c4db3a8a5d2": {
+    "zh": "精选的 Claude 交易资源列表。",
+    "at": "2026-12-18T00:44:18+00:00"
   }
 }
