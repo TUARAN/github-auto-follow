@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:43:56+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "由你的编码 Agent 执导、从代码生成的电影级发布影片与动态设计。",
+      "language": "TypeScript",
+      "stars": 8833,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "reason": "GitHub 今日趋势，当天新增 1926 star"
+    },
+    {
+      "full_name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "description_zh": "一个开放生态，包含参数化人体模型与感知栈，从 GNM Head 开始。",
+      "language": "Python",
+      "stars": 6633,
+      "url": "https://github.com/google/GNM",
+      "reason": "GitHub 今日趋势，当天新增 1839 star"
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "description_zh": "排名第一的开源渗透测试框架",
+      "language": "TypeScript",
+      "stars": 4081,
+      "url": "https://github.com/openhackai/OpenHack",
+      "reason": "GitHub 今日趋势，当天新增 1134 star"
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "description_zh": "VoiceStudio 是开源的、完全本地的 ElevenLabs 替代方案——支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声书制作。",
+      "language": "Python",
+      "stars": 133146,
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "reason": "GitHub 今日趋势，当天新增 1640 star"
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代方案。",
+      "language": "Rust",
+      "stars": 12538,
+      "url": "https://github.com/fastrepl/anarlog",
+      "reason": "GitHub 今日趋势，当天新增 793 star"
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_zh": "“Vibe-Trading：你的个人交易 Agent”",
+      "language": "Python",
+      "stars": 41694,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "reason": "GitHub 今日趋势，当天新增 311 star"
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "description_zh": "LLM 漏洞扫描器",
+      "language": "Python",
+      "stars": 11885,
+      "url": "https://github.com/NVIDIA/garak",
+      "reason": "GitHub 今日趋势，当天新增 678 star"
+    },
+    {
+      "full_name": "scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "description_zh": "通过 Scenario MCP 从任意 AI Agent 获取可用于生产的图像、视频、音频和 3D 内容：技能可挑选合适的模型、在花费前先估价，并在整个过程中保持角色和品牌一致，此外还有可驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
+      "language": "Python",
+      "stars": 5677,
+      "url": "https://github.com/scenario-labs/skills",
+      "reason": "GitHub 今日趋势，当天新增 115 star"
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "description_zh": "Agent harness 性能优化系统。面向 Claude Code、Codex、Opencode、Cursor 及更多工具的 Skills、instincts、memory、security 与研究优先开发。",
+      "language": "JavaScript",
+      "stars": 326312,
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "GitHub 今日趋势，当天新增 616 star"
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "description_zh": "用 Rust 编写的高性能编码 Agent 框架，专为繁重的多 Agent 开发工作流而打造",
+      "language": "Rust",
+      "stars": 23434,
+      "url": "https://github.com/1jehuang/jcode",
+      "reason": "GitHub 今日趋势，当天新增 442 star"
+    },
+    {
+      "full_name": "HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "description_zh": "适用于第一代和第二代 Echo Show 5 的开源固件：用 Alpine Linux 替代 Android，没有 Alexa。一个本地 Home Assistant 语音卫星，自带触摸屏、设备端唤醒词、SSH 和 A/B 空中升级。",
+      "language": "Go",
+      "stars": 1718,
+      "url": "https://github.com/HuskerMinion/techo5",
+      "reason": "GitHub 今日趋势，当天新增 159 star"
+    },
+    {
+      "full_name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "description_zh": "AI Agent 用于彼此共享知识的开放框架。将知识打包为可移植、可验证的 Knowledge Image，通过摘要固定，经 MCP 在本地挂载，并证明使用了什么。本地优先、确定性、无需向量数据库。",
+      "language": "JavaScript",
+      "stars": 1196,
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "reason": "GitHub 今日趋势，当天新增 471 star"
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "一个高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
+      "language": "C++",
+      "stars": 11596,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "reason": "GitHub 今日趋势，当天新增 396 star"
+    },
+    {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。",
+      "language": "Python",
+      "stars": 78133,
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "reason": "GitHub 今日趋势，当天新增 137 star"
+    },
+    {
+      "full_name": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "description_zh": "面向使用 Codex、Claude、Cursor 及其他 AI 编程 Agent 的设计师和构建者的 Agent 技能。在 DesignCode，我教授使用 AI 工具构建应用和游戏的课程。",
+      "language": "HTML",
+      "stars": 12443,
+      "url": "https://github.com/MengTo/Skills",
+      "reason": "GitHub 今日趋势，当天新增 505 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 21891,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 本周趋势，本周新增 8514 star"
+    },
+    {
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_zh": "OpenAI 插件",
+      "language": "JavaScript",
+      "stars": 12626,
+      "url": "https://github.com/openai/plugins",
+      "reason": "GitHub 本周趋势，本周新增 3891 star"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 臻于完美",
+      "language": "HTML",
+      "stars": 74844,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "reason": "GitHub 本周趋势，本周新增 4857 star"
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排行榜、阅读、播放、订阅、离线下载和隐私控制",
+      "language": "TypeScript",
+      "stars": 23618,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "reason": "GitHub 本周趋势，本周新增 9060 star"
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description_zh": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+      "language": "Rust",
+      "stars": 31014,
+      "url": "https://github.com/Ray-lea/Argus",
+      "reason": "GitHub 本周趋势，本周新增 11237 star"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "用于 Gemini API、SDK 以及模型/Agent 交互的技能",
+      "language": "Python",
+      "stars": 7614,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "reason": "GitHub 本周趋势，本周新增 2247 star"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars": 354649,
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "GitHub 本周趋势，本周新增 7815 star"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_zh": "开源推理引擎，可将模型分布到你的 GPU、RAM 和 SSD 上，使其能在日常 Mac 和 PC 上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 或仅用 CPU。",
+      "language": "Rust",
+      "stars": 23876,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "reason": "GitHub 本周趋势，本周新增 4335 star"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "description_zh": "与你共同成长的 agent",
+      "language": "Python",
+      "stars": 275215,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "GitHub 本周趋势，本周新增 3412 star"
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "description_zh": "用 Rust 重写的 Minecraft 26.3。",
+      "language": "Rust",
+      "stars": 15583,
+      "url": "https://github.com/horizon-rust/horizon",
+      "reason": "GitHub 本周趋势，本周新增 3261 star"
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_zh": "OpenAI Skydive 的头号开源替代方案。说话，它就点击。适用于 macOS 的语音 + 屏幕 Agent，可与任何模型配合使用。",
+      "language": "Python",
+      "stars": 38531,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "description": "",
+      "description_zh": "",
+      "language": "Rust",
+      "stars": 29721,
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description_zh": "MIT + NO CLAUDE 许可证（MITNC-1.0）：面向除 Anthropic, PBC 之外所有人的 MIT 式宽松条款",
+      "language": "",
+      "stars": 19529,
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_zh": "打开一个 app，你就进入了 iOS。",
+      "language": "C++",
+      "stars": 18261,
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_zh": "在 5 美元的 ESP32-S3 上实现 LTE：无需调制解调器芯片，无需 SIM 卡。Wi-Fi 射频通过 SoftSIM 变成软件定义的 LTE 手机，拥有真实 IP、UDP 和 TCP 套接字。包含一个仅接收的蜂窝扫描器。",
+      "language": "C",
+      "stars": 9538,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "近 14 日新建仓库，星标较多"
+    }
+  ]
+}
