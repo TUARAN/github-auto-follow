@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:45:29+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description_zh": "NVIDIA Open Computer Agent (NOCA)：一个用于在隔离目标机器上进行桌面、浏览器和终端工作流的计算机使用 Agent 和 CLI。",
+      "language": "Python",
+      "stars": 8749,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "reason": "GitHub 今日趋势，当天新增 2518 star"
+    },
+    {
+      "full_name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "description_zh": "一个开放生态，包含参数化人体模型与感知栈，从 GNM Head 开始。",
+      "language": "Python",
+      "stars": 8209,
+      "url": "https://github.com/google/GNM",
+      "reason": "GitHub 今日趋势，当天新增 2312 star"
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "一个高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
+      "language": "C++",
+      "stars": 12128,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "reason": "GitHub 今日趋势，当天新增 568 star"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description_zh": "将任意网站逆向工程为类型化 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+      "language": "Python",
+      "stars": 7826,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "reason": "GitHub 今日趋势，当天新增 324 star"
+    },
+    {
+      "full_name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "description_zh": "适用于 Google 产品和技术的 Agent Skills",
+      "language": "Python",
+      "stars": 26726,
+      "url": "https://github.com/google/skills",
+      "reason": "GitHub 今日趋势，当天新增 117 star"
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_zh": "“Vibe-Trading：你的个人交易 Agent”",
+      "language": "Python",
+      "stars": 42417,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "reason": "GitHub 今日趋势，当天新增 838 star"
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "description_zh": "LLM 漏洞扫描器",
+      "language": "Python",
+      "stars": 12520,
+      "url": "https://github.com/NVIDIA/garak",
+      "reason": "GitHub 今日趋势，当天新增 1025 star"
+    },
+    {
+      "full_name": "google-research/harness2",
+      "description": "",
+      "description_zh": "",
+      "language": "Python",
+      "stars": 32432,
+      "url": "https://github.com/google-research/harness2",
+      "reason": "GitHub 今日趋势，当天新增 510 star"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "description_zh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars": 59991,
+      "url": "https://github.com/alibaba/open-code-review",
+      "reason": "GitHub 今日趋势，当天新增 63 star"
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "description_zh": "排名第一的开源渗透测试框架",
+      "language": "TypeScript",
+      "stars": 4999,
+      "url": "https://github.com/openhackai/OpenHack",
+      "reason": "GitHub 今日趋势，当天新增 1089 star"
+    },
+    {
+      "full_name": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "description_zh": "面向使用 Codex、Claude、Cursor 及其他 AI 编程 Agent 的设计师和构建者的 Agent 技能。在 DesignCode，我教授使用 AI 工具构建应用和游戏的课程。",
+      "language": "HTML",
+      "stars": 13159,
+      "url": "https://github.com/MengTo/Skills",
+      "reason": "GitHub 今日趋势，当天新增 920 star"
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "description_zh": "用 Rust 编写的高性能编码 Agent 框架，专为繁重的多 Agent 开发工作流而打造",
+      "language": "Rust",
+      "stars": 23742,
+      "url": "https://github.com/1jehuang/jcode",
+      "reason": "GitHub 今日趋势，当天新增 338 star"
+    },
+    {
+      "full_name": "twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "description_zh": "用于开发响应式、移动优先 Web 项目的最流行的 HTML、CSS 和 JavaScript 框架。",
+      "language": "JavaScript",
+      "stars": 175393,
+      "url": "https://github.com/twbs/bootstrap",
+      "reason": "GitHub 今日趋势，当天新增 22 star"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description_zh": "一个为跨多个平台构建专业 UI/UX 提供设计智能的 AI skill。",
+      "language": "Python",
+      "stars": 167327,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "reason": "GitHub 今日趋势，当天新增 432 star"
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代方案。",
+      "language": "Rust",
+      "stars": 13263,
+      "url": "https://github.com/fastrepl/anarlog",
+      "reason": "GitHub 今日趋势，当天新增 802 star"
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "description_zh": "AI agent 工具包：统一的 LLM API、agent 循环、TUI、编码 agent CLI",
+      "language": "TypeScript",
+      "stars": 128531,
+      "url": "https://github.com/earendil-works/pi",
+      "reason": "GitHub 今日趋势，当天新增 321 star"
+    },
+    {
+      "full_name": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "description_zh": "UI 动效 agent，包含 43+ 个精心制作的过渡效果的库，以及一个契合你工作流的 skill。",
+      "language": "HTML",
+      "stars": 7454,
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "reason": "GitHub 今日趋势，当天新增 127 star"
+    },
+    {
+      "full_name": "vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "description_zh": "下一代前端工具。它很快！",
+      "language": "TypeScript",
+      "stars": 84782,
+      "url": "https://github.com/vitejs/vite",
+      "reason": "GitHub 今日趋势，当天新增 42 star"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "由你的编码 Agent 执导、从代码生成的电影级发布影片与动态设计。",
+      "language": "TypeScript",
+      "stars": 10436,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "reason": "GitHub 今日趋势，当天新增 1949 star"
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "description_zh": "仅需一张图片即可实时换脸和一键视频深度伪造",
+      "language": "Python",
+      "stars": 100651,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "reason": "GitHub 今日趋势，当天新增 417 star"
+    },
+    {
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_zh": "OpenAI 插件",
+      "language": "JavaScript",
+      "stars": 12792,
+      "url": "https://github.com/openai/plugins",
+      "reason": "GitHub 本周趋势，本周新增 3920 star"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 臻于完美",
+      "language": "HTML",
+      "stars": 75182,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "reason": "GitHub 本周趋势，本周新增 5211 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 22651,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 本周趋势，本周新增 7614 star"
+    },
+    {
+      "full_name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "description_zh": "一款快速的原生 Microsoft Teams 聊天客户端。",
+      "language": "Rust",
+      "stars": 3774,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "reason": "GitHub 本周趋势，本周新增 2253 star"
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description_zh": "现代 Windows 任务管理器 · 使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。",
+      "language": "Rust",
+      "stars": 32887,
+      "url": "https://github.com/Ray-lea/Argus",
+      "reason": "GitHub 本周趋势，本周新增 11708 star"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "用于 Gemini API、SDK 以及模型/Agent 交互的技能",
+      "language": "Python",
+      "stars": 7760,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "reason": "GitHub 本周趋势，本周新增 2379 star"
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台成人内容客户端，涵盖图片、视频、asmr、小说和游戏资源；统一搜索、排行榜、阅读、播放、订阅、离线下载和隐私控制",
+      "language": "TypeScript",
+      "stars": 24366,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "reason": "GitHub 本周趋势，本周新增 7768 star"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars": 355449,
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "GitHub 本周趋势，本周新增 7707 star"
+    },
+    {
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "description_zh": "openpilot 是一个机器人操作系统。目前，它可为 300 多款受支持的汽车升级驾驶辅助系统。",
+      "language": "Python",
+      "stars": 66568,
+      "url": "https://github.com/commaai/openpilot",
+      "reason": "GitHub 本周趋势，本周新增 2160 star"
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "description_zh": "用 Rust 重写的 Minecraft 26.3。",
+      "language": "Rust",
+      "stars": 15766,
+      "url": "https://github.com/horizon-rust/horizon",
+      "reason": "GitHub 本周趋势，本周新增 2217 star"
+    }
+  ]
+}
