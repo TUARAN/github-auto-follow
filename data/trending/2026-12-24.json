@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T08:45:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "description_zh": "面向 Agent、LLM 和 ML 模型的开源 AI 工程平台。MLflow 让各种规模的团队都能调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。",
+      "language": "Python",
+      "stars": 29437,
+      "url": "https://github.com/mlflow/mlflow",
+      "reason": "GitHub 今日趋势，当天新增 14 star"
+    },
+    {
+      "full_name": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "description_zh": "使用 Python 类型提示进行数据验证",
+      "language": "Python",
+      "stars": 30131,
+      "url": "https://github.com/pydantic/pydantic",
+      "reason": "GitHub 今日趋势，当天新增 34 star"
+    },
+    {
+      "full_name": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "description_zh": "Apache Kafka - 分布式事件流平台",
+      "language": "Java",
+      "stars": 34446,
+      "url": "https://github.com/apache/kafka",
+      "reason": "GitHub 今日趋势，当天新增 17 star"
+    },
+    {
+      "full_name": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "description_zh": "一个用于构建用户界面的声明式、高效且灵活的 JavaScript 库。",
+      "language": "TypeScript",
+      "stars": 37181,
+      "url": "https://github.com/solidjs/solid",
+      "reason": "GitHub 今日趋势"
+    },
+    {
+      "full_name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "description_zh": "为我们其余人打造的 Web 开发",
+      "language": "JavaScript",
+      "stars": 90227,
+      "url": "https://github.com/sveltejs/svelte",
+      "reason": "GitHub 今日趋势，当天新增 24 star"
+    },
+    {
+      "full_name": "golang/go",
+      "description": "The Go programming language",
+      "description_zh": "Go 编程语言",
+      "language": "Go",
+      "stars": 138393,
+      "url": "https://github.com/golang/go",
+      "reason": "GitHub 今日趋势，当天新增 45 star"
+    },
+    {
+      "full_name": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "description_zh": "可扩展、可移植且分布式的梯度提升（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等。可在单机、Hadoop、Spark、Dask、Flink 和 DataFlow 上运行",
+      "language": "C++",
+      "stars": 29158,
+      "url": "https://github.com/dmlc/xgboost",
+      "reason": "GitHub 今日趋势，当天新增 5 star"
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "description_zh": "面向 LLM 的高吞吐、内存高效的推理与服务引擎",
+      "language": "Python",
+      "stars": 99413,
+      "url": "https://github.com/vllm-project/vllm",
+      "reason": "GitHub 今日趋势，当天新增 55 star"
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "description_zh": "具备原生 AI 能力的 fair-code 工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，400+ 集成。",
+      "language": "TypeScript",
+      "stars": 215126,
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "GitHub 今日趋势，当天新增 139 star"
+    },
+    {
+      "full_name": "electron/electron",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "description_zh": ":electron: 使用 JavaScript、HTML 和 CSS 构建跨平台桌面应用",
+      "language": "C++",
+      "stars": 124507,
+      "url": "https://github.com/electron/electron",
+      "reason": "GitHub 今日趋势，当天新增 17 star"
+    },
+    {
+      "full_name": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "description_zh": "查找并修复 JavaScript 代码中的问题。",
+      "language": "JavaScript",
+      "stars": 27774,
+      "url": "https://github.com/eslint/eslint",
+      "reason": "GitHub 今日趋势，当天新增 4 star"
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "description_zh": "π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测——全程无需任何视频像素。",
+      "language": "Rust",
+      "stars": 110047,
+      "url": "https://github.com/ruvnet/RuView",
+      "reason": "GitHub 今日趋势，当天新增 649 star"
+    },
+    {
+      "full_name": "gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "description_zh": "全球最快的网站构建框架。",
+      "language": "Go",
+      "stars": 90860,
+      "url": "https://github.com/gohugoio/hugo",
+      "reason": "GitHub 今日趋势，当天新增 14 star"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description_zh": "一个为跨多个平台构建专业 UI/UX 提供设计智能的 AI skill。",
+      "language": "Python",
+      "stars": 168533,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "reason": "GitHub 今日趋势，当天新增 1249 star"
+    },
+    {
+      "full_name": "mongodb/mongo",
+      "description": "The MongoDB Database",
+      "description_zh": "MongoDB 数据库",
+      "language": "C++",
+      "stars": 28777,
+      "url": "https://github.com/mongodb/mongo",
+      "reason": "GitHub 今日趋势，当天新增 7 star"
+    },
+    {
+      "full_name": "keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "description_zh": "面向现代应用和服务的开源身份与访问管理",
+      "language": "Java",
+      "stars": 38576,
+      "url": "https://github.com/keycloak/keycloak",
+      "reason": "GitHub 今日趋势，当天新增 23 star"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description_zh": "将任意网站逆向工程为类型化 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+      "language": "Python",
+      "stars": 8603,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "reason": "GitHub 今日趋势，当天新增 851 star"
+    },
+    {
+      "full_name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description_zh": "NVIDIA Open Computer Agent (NOCA)：一个用于在隔离目标机器上进行桌面、浏览器和终端工作流的计算机使用 Agent 和 CLI。",
+      "language": "Python",
+      "stars": 11163,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "reason": "GitHub 今日趋势，当天新增 2957 star"
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "description_zh": "AI agent 工具包：统一的 LLM API、agent 循环、TUI、编码 agent CLI",
+      "language": "TypeScript",
+      "stars": 128969,
+      "url": "https://github.com/earendil-works/pi",
+      "reason": "GitHub 今日趋势，当天新增 526 star"
+    },
+    {
+      "full_name": "appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "description_zh": "面向 Agent 与开发者的开源云平台。包含 Auth、Databases、Storage、Functions、Messaging、Hosting、Realtime、WAF 等",
+      "language": "TypeScript",
+      "stars": 59211,
+      "url": "https://github.com/appwrite/appwrite",
+      "reason": "GitHub 今日趋势，当天新增 34 star"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "description_zh": "安全、快速、高效，经阿里巴巴规模实战检验。混合架构代码审查工具：确定性流水线 + LLM Agent，精确到行级评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+      "language": "Go",
+      "stars": 60365,
+      "url": "https://github.com/alibaba/open-code-review",
+      "reason": "GitHub 今日趋势，当天新增 414 star"
+    },
+    {
+      "full_name": "mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "description_zh": "JavaScript 3D 库。",
+      "language": "JavaScript",
+      "stars": 122276,
+      "url": "https://github.com/mrdoob/three.js",
+      "reason": "GitHub 今日趋势，当天新增 150 star"
+    },
+    {
+      "full_name": "evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "description_zh": "面向 Web 的极速打包工具",
+      "language": "Go",
+      "stars": 40311,
+      "url": "https://github.com/evanw/esbuild",
+      "reason": "GitHub 今日趋势，当天新增 4 star"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "由你的编码 Agent 执导、从代码生成的电影级发布影片与动态设计。",
+      "language": "TypeScript",
+      "stars": 11616,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "reason": "GitHub 本周趋势，本周新增 9219 star"
+    },
+    {
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_zh": "OpenAI 插件",
+      "language": "JavaScript",
+      "stars": 12936,
+      "url": "https://github.com/openai/plugins",
+      "reason": "GitHub 本周趋势，本周新增 3459 star"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "从 vibe coding 到 agentic engineering——熟能生巧，让 Claude 臻于完美",
+      "language": "HTML",
+      "stars": 75449,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "reason": "GitHub 本周趋势，本周新增 4733 star"
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "一个高性能分布式文件系统，旨在应对 AI 训练和推理工作负载的挑战。",
+      "language": "C++",
+      "stars": 12546,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "reason": "GitHub 本周趋势，本周新增 1847 star"
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_zh": "开源、本地优先的 AI 记事本，用于私密会议。无机器人、本地 SQLite、BYOK，是 Granola 的原生 Rust/GPUI 替代方案。",
+      "language": "Rust",
+      "stars": 13813,
+      "url": "https://github.com/fastrepl/anarlog",
+      "reason": "GitHub 本周趋势，本周新增 3416 star"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "用于 Gemini API、SDK 以及模型/Agent 交互的技能",
+      "language": "Python",
+      "stars": 7883,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "reason": "GitHub 本周趋势，本周新增 2498 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 23196,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 本周趋势，本周新增 5794 star"
+    }
+  ]
+}
