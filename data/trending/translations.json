@@ -998,5 +998,33 @@
   "0ccdeb7411c4404cedb88f60251fdf937c1f3da3": {
     "zh": "UI 动效 Agent，包含 66+ 个精心制作的过渡效果库，以及契合你工作流的技能。",
     "at": "2026-12-26T00:44:32+00:00"
+  },
+  "58d357687e95173430d108582d657f278a3435bf": {
+    "zh": "Google 的运筹学工具：",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "d61ce25a7451724cb09db21f58c1531af50a2846": {
+    "zh": "用于评估、观测和改进 LLM 与 AI Agent 应用的开源端到端平台。Tracing · Evals · Simulations · Datasets · Gateway · Guardrails。可自托管。Apache 2.0。",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "a9872414d59a3e00026913042e0b0d879f61860e": {
+    "zh": "面向 LinkedIn 的 Claude skills。12 个 Claude Code 和 Codex skills，可在终端中撰写听起来像真人写的 LinkedIn 帖子、打造能引起关注的评论、分析你的信息流并建立发布节奏。内容工程由 Creative Content Crafts 提供。MIT。",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "32ac41c40dc1d7c4b05535a4b504172d98c76d21": {
+    "zh": "收录某些奇怪的视频。",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "23d8256e06799b22a8c5ceacf06ef1e12fd8407e": {
+    "zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流的 LLM 就绪 markdown/JSON。",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "f0ef90994d86bdf99e0d1959f17b87fd3c1567c0": {
+    "zh": "pi coding agent 的 Web UI",
+    "at": "2026-12-27T00:46:58+00:00"
+  },
+  "c4a07b2ff7811bac3532d31047ea579aa3099ba5": {
+    "zh": "3,978+ 个可复用的 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
+    "at": "2026-12-27T00:46:58+00:00"
   }
 }
