@@ -1026,5 +1026,37 @@
   "c4a07b2ff7811bac3532d31047ea579aa3099ba5": {
     "zh": "3,978+ 个可复用的 AI agent skills，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 增加了本地目录发现、agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
     "at": "2026-12-27T00:46:58+00:00"
+  },
+  "fd23930eb6be85e257cfc3d450784a0e793f250d": {
+    "zh": "为你的 AI Agent 赋予看见整个互联网的眼睛。读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu——一个 CLI，零 API 费用。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "adf070e5b764bbae2659b5959a8b2f6d6402c21a": {
+    "zh": "通过大规模弱监督实现稳健的语音识别",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "a205b0f2bd7f1dd72e2391febdc2720983e782fa": {
+    "zh": "基于修补版 Chromium 构建的开源反检测指纹浏览器——为 AI Agent（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离配置文件、代理和本地运行时。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "1488f6b0eed20c72045c62c51eef0e4c43e6869b": {
+    "zh": "我们正在从零开始重建并开源全世界的软件。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "390fd0e284a654a7658669521e8ed60287781e0a": {
+    "zh": "将 Agent 带到移动端。在云端大规模部署真实的 iPhone 和 Android 设备。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "22dc2daaf11190619fc5cdad99c89125cfdb6cd6": {
+    "zh": "一个用于 GPU 加速仿真、机器人和机器学习的 Python 框架。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "dfb1be83c54a708782782f4c2a5662dc9819e213": {
+    "zh": "面向 Claude Code、Codex、Cursor 和 Gemini CLI 的 4,009+ 个可复用 AI Agent 技能。AAS Core 增加了本地目录发现、Agent 自主选择和计划预览。支持 CLI、MCP 和插件。",
+    "at": "2026-12-28T00:49:03+00:00"
+  },
+  "949d74719a4afbd4f93ac09533c9e501ef4a2b59": {
+    "zh": "UI 动效 Agent、包含 66 个精心制作的过渡效果的库，以及契合你工作流的技能。",
+    "at": "2026-12-28T00:49:03+00:00"
   }
 }
