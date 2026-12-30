@@ -1078,5 +1078,21 @@
   "1b882f8bdb8c8cb85cc423c34cd4c4c73131debb": {
     "zh": "用 Rust 编写的 Windows 11 任务栏、主面板、开始菜单和窗口切换器",
     "at": "2026-12-29T00:56:59+00:00"
+  },
+  "84e95ac11d57f9abb4f17048a11073b52488d9c6": {
+    "zh": "Render Anything Engine：告诉你的 AI 要制作什么。以 React 和 TypeScript 形式呈现的视频、动态图形、3D 和游戏，在你自己的 GPU 上渲染。Rust + Bevy，支持 macOS、Linux 和 Windows。",
+    "at": "2026-12-30T00:46:09+00:00"
+  },
+  "38d4657d5b21b1388dce12de337bfb6e3edca6e8": {
+    "zh": "RAGFlow 是一个 Agent 原生数据库：一个检索增强生成（RAG）引擎，已发展为上下文基础设施。",
+    "at": "2026-12-30T00:46:09+00:00"
+  },
+  "51ce2b44b740594d853a79bc416e83e17eb92289": {
+    "zh": "为你的编码 Agent 打造的设计词汇。用 polish 和 bolder 引导，用 critique 和 audit 审查，在 AI 垃圾内容发布前将其拦截。",
+    "at": "2026-12-30T00:46:09+00:00"
+  },
+  "58cceda466a2cd5d5bcde66193c6ba1fc0d9c181": {
+    "zh": "AI Agent harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+    "at": "2026-12-30T00:46:09+00:00"
   }
 }
