@@ -1094,5 +1094,33 @@
   "58cceda466a2cd5d5bcde66193c6ba1fc0d9c181": {
     "zh": "AI Agent harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
     "at": "2026-12-30T00:46:09+00:00"
+  },
+  "87835d7f6d1e24be91ffb5afb6361595fb4804ad": {
+    "zh": "VoxCPM2：无 Tokenizer 的 TTS，用于多语言语音生成、创意音色设计和逼真克隆",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "4c3743b8084e2f7386dcfd4bef0a2013effd543e": {
+    "zh": "已暂停。更新：thisnick.me/updates",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "0cfddf4dbbfa6d10d2bb7f24053a11e5d2d3b25d": {
+    "zh": "面向 Claude Code 和 AI Agent 的营销技能：CRO、文案写作、SEO、分析和增长工程。",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "e42cc077cc51b5f9fd236373c157e58e86b5e3d5": {
+    "zh": "UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等），适用于 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统（Rust）：SEC2 scrubber -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20 30 40 和 GTX 16 系列上验证。",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "f0d41463533662412c67dee03eef7b1b284509f6": {
+    "zh": "我的所有越狱列表",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "f7706e6869490a887d403e077727f30d5eef3975": {
+    "zh": "开源 AI 角色参考工作台与 ComfyUI 插件——四合一图库，含 1,000 张原创角色设定图（三视图 + 服装拆解）、Pose（Depth）、服装与肖像 + GPT Image、Gemini、Qwen、Doubao、PixAI 及 ComfyUI Studio（中文 / EN / 泰语）",
+    "at": "2026-12-31T00:43:07+00:00"
+  },
+  "05a9be80e43d1a326a3b8c800adef07cebecf307": {
+    "zh": "用 Blood 编写的代码优先电影工作室",
+    "at": "2026-12-31T00:43:07+00:00"
   }
 }
