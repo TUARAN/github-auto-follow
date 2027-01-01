@@ -1,0 +1,283 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:49:42+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    "github-trending-daily",
+    "github-trending-weekly",
+    "github-search-new"
+  ],
+  "count": 30,
+  "items": [
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description_zh": "可将请求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，以及现在可在浏览器中游玩的完整游戏。",
+      "language": "Python",
+      "stars": 15952,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "reason": "GitHub 今日趋势，当天新增 1260 star"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_zh": "面向真正工程师的技能。直接来自我的 .agents 目录。",
+      "language": "Shell",
+      "stars": 363606,
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "GitHub 今日趋势，当天新增 1489 star"
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "description_zh": "Shannon 是一款面向 Web 应用和 API 的 AI 渗透测试工具。它分析你的源代码，识别攻击向量，并执行真实漏洞利用，在生产环境上线前证明漏洞存在。",
+      "language": "TypeScript",
+      "stars": 56005,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "reason": "GitHub 今日趋势，当天新增 207 star"
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "将 PDF 和 Office 文档等复杂文档转换为适用于 Agentic 工作流的 LLM 就绪 markdown/JSON。",
+      "language": "Python",
+      "stars": 90588,
+      "url": "https://github.com/opendatalab/MinerU",
+      "reason": "GitHub 今日趋势，当天新增 968 star"
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "description_zh": "🕵️‍♂️ 通过用户名从 3 万个网站收集某人的档案",
+      "language": "Python",
+      "stars": 42939,
+      "url": "https://github.com/soxoj/maigret",
+      "reason": "GitHub 今日趋势，当天新增 152 star"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "description_zh": "Firecrawl 是让您的 Agent 更智能的知识基础设施。它将您的 Agent 连接到网络，以及 Alexandria——我们涵盖其他一切内容的库。",
+      "language": "TypeScript",
+      "stars": 227375,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "GitHub 今日趋势，当天新增 1189 star"
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "description_zh": "Render Anything Engine：告诉你的 AI 要制作什么。用 TypeScript 制作视频、动态图形、3D 和游戏，使用 Solid 和 Three.js，在你自己的 GPU 上渲染。支持 macOS、Linux 和 Windows。",
+      "language": "TypeScript",
+      "stars": 9574,
+      "url": "https://github.com/shinyobjectz/raea",
+      "reason": "GitHub 今日趋势，当天新增 318 star"
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "description_zh": "🪓 一个用于后台任务、AI Agent 和持久化工作流的编排引擎",
+      "language": "Go",
+      "stars": 8763,
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "reason": "GitHub 今日趋势，当天新增 35 star"
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "description_zh": "一个开源的长周期 SuperAgent harness，能够研究、编码和创作。借助沙箱、记忆、工具、技能、子 Agent 和消息网关，它可以处理从几分钟到数小时不等的不同层级任务。",
+      "language": "Python",
+      "stars": 88284,
+      "url": "https://github.com/bytedance/deer-flow",
+      "reason": "GitHub 今日趋势，当天新增 376 star"
+    },
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description_zh": "UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等），适用于 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统（Rust）：SEC2 scrubber -> FWSEC/WPR2 -> 签名 Booter -> 通用任意 PLM 攻击 falcgen-payload。已在大多数 RTX 20 30 40 和 GTX 16 系列上验证。",
+      "language": "Rust",
+      "stars": 7783,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "reason": "GitHub 今日趋势，当天新增 1774 star"
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "description_zh": "在思考和行动的同时看、听、说。",
+      "language": "Python",
+      "stars": 28045,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "reason": "GitHub 今日趋势，当天新增 213 star"
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "description_zh": "📡 你的个人 AI 新闻雷达。更少噪音，更多信号。 | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 24974,
+      "url": "https://github.com/Thysrael/Horizon",
+      "reason": "GitHub 本周趋势，本周新增 8402 star"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description_zh": "将任意网站逆向工程为类型化 API 客户端。支持 Claude Code、Codex、Cursor 和 OpenCode。",
+      "language": "Python",
+      "stars": 17310,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "reason": "GitHub 本周趋势，本周新增 7424 star"
+    },
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "description_zh": "为你的 AI Agent 赋予看见整个互联网的眼睛。读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu——一个 CLI，零 API 费用。",
+      "language": "Python",
+      "stars": 131775,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "reason": "GitHub 本周趋势，本周新增 8475 star"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "面向红队的自主 Hacking Agent",
+      "language": "Python",
+      "stars": 33186,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reason": "GitHub 本周趋势，本周新增 9499 star"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description_zh": "一个为跨多个平台构建专业 UI/UX 提供设计智能的 AI skill。",
+      "language": "Python",
+      "stars": 177361,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "reason": "GitHub 本周趋势，本周新增 8164 star"
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "description_zh": "开源 AI 角色参考工作台与 ComfyUI 插件——四合一图库，含 1,000 张原创角色设定图（三视图 + 服装拆解）、Pose（Depth）、服装与肖像 + GPT Image、Gemini、Qwen、Doubao、PixAI 及 ComfyUI Studio（中文 / EN / 泰语）",
+      "language": "TypeScript",
+      "stars": 13722,
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "reason": "GitHub 本周趋势，本周新增 2643 star"
+    },
+    {
+      "full_name": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "description_zh": "面向 LinkedIn 的 Claude skills。12 个 Claude Code 和 Codex skills，可在终端中撰写听起来像真人写的 LinkedIn 帖子、打造能引起关注的评论、分析你的信息流并建立发布节奏。内容工程由 Creative Content Crafts 提供。MIT。",
+      "language": "Python",
+      "stars": 9789,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "reason": "GitHub 本周趋势，本周新增 2947 star"
+    },
+    {
+      "full_name": "Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "description_zh": "将 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星设备。保留 Amazon 的麦克风处理和唤醒词引擎，用一个小型 C 守护进程替代 Alexa，支持 ESPHome 或 Wyoming。通过 Music Assistant 实现多房间音乐，支持蓝牙音箱和代理，无需云端。",
+      "language": "C",
+      "stars": 4836,
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "reason": "GitHub 本周趋势，本周新增 1532 star"
+    },
+    {
+      "full_name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "description_zh": "Google 的运筹学工具：",
+      "language": "C++",
+      "stars": 17042,
+      "url": "https://github.com/google/or-tools",
+      "reason": "GitHub 本周趋势，本周新增 2299 star"
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "description_zh": "dsh-go — 将 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋：可在手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 87351,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "reason": "GitHub 本周趋势，本周新增 13294 star"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "由你的编码 Agent 执导、从代码生成的电影级发布影片与动态设计。",
+      "language": "TypeScript",
+      "stars": 16954,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "reason": "GitHub 本周趋势，本周新增 4689 star"
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "description_zh": "MIT + 禁止捕获许可证（MITNC-1.1）：MIT 风格的宽松许可证，但排除施加不对称 AI 研究限制或 VIP 门槛的受控群体",
+      "language": "",
+      "stars": 26674,
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "description_zh": "用 Rust 编写的 Windows 11 任务栏、主面板、开始菜单和窗口切换器",
+      "language": "Rust",
+      "stars": 14243,
+      "url": "https://github.com/fursonek/smooth",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "description_zh": "用 Blood 编写的代码优先电影工作室",
+      "language": "C",
+      "stars": 8495,
+      "url": "https://github.com/anomalyco/bloodshot",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "description_zh": "AI Agent harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+      "language": "Go",
+      "stars": 8477,
+      "url": "https://github.com/yetone/alma",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "description_zh": "为设计师和开发者精选的真实世界 UI 交互、动效模式和设计指南合集。",
+      "language": "Python",
+      "stars": 6922,
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "description_zh": "用 Blood 从零编写的无头浏览器：HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 集于一个文件",
+      "language": "JavaScript",
+      "stars": 5922,
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "description_zh": "仅用 50 MB 内存的完整 Android 模拟器。无需虚拟机，在单个进程中运行 Android 11 应用，支持 Windows、Linux 和浏览器。",
+      "language": "Rust",
+      "stars": 4383,
+      "url": "https://github.com/zhinea/tinydroid",
+      "reason": "近 14 日新建仓库，星标较多"
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "description_zh": "无需虚拟机即可在 Android 上运行 Windows 程序：原生运行 ARM64，通过 Windows 自带的转译器运行 x64 和 32 位 x86。一个用户态 NT 内核。",
+      "language": "C++",
+      "stars": 4325,
+      "url": "https://github.com/everettjf/PocketNT",
+      "reason": "近 14 日新建仓库，星标较多"
+    }
+  ]
+}
